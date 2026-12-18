@@ -1,6 +1,7 @@
 [![NuGet](https://img.shields.io/nuget/v/neXn.Ipify?style=flat-square&logo=nuget&label=NuGet)](https://www.nuget.org/packages/neXn.Ipify)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/neXn.Ipify?style=flat-square&logo=nuget&label=Downloads)](https://www.nuget.org/packages/neXn.Ipify)
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet)
+![.NET](https://img.shields.io/badge/.NET-11.0-512BD4?style=flat-square&logo=dotnet)
 ![C#](https://img.shields.io/badge/C%23-13-512BD4?style=flat-square&logo=csharp)
 [![License](https://img.shields.io/github/license/spreedated/IpifyLibrary?style=flat-square)](https://github.com/spreedated/IpifyLibrary/blob/master/LICENSE)
 
@@ -20,7 +21,7 @@ A lightweight modern .NET client for the [ipify](https://www.ipify.org/) and [Ge
 - Built on `HttpClient`
 - Uses `System.Text.Json`
 - No unnecessary third-party runtime dependencies
-- Designed for .NET 10
+- Designed for .NET 10 & .NET 11
 
 ## Public IP Address
 

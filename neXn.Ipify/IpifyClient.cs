@@ -31,7 +31,7 @@ namespace neXn.Ipify
         #region Ctor
         public IpifyClient()
         {
-            this._client = new();
+            _client = new();
         }
 
         public IpifyClient(string apikey) : this()
@@ -126,17 +126,17 @@ namespace neXn.Ipify
         }
 
         #region Dispose
-        private bool disposedValue;
+        private bool _disposedValue;
         protected virtual void Dispose(bool disposing)
         {
-            if (!disposedValue)
+            if (!_disposedValue)
             {
                 if (disposing)
                 {
                     _client?.Dispose();
                 }
 
-                disposedValue = true;
+                _disposedValue = true;
             }
         }
         public void Dispose()
